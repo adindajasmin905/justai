@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-pink: #EC4899;
+  --color-brand-pink-accent: #F472B6;
+  --color-brand-pink-light: #F3A8C6;
+  --color-brand-pink-soft: #FAF7F8;
+  --color-brand-pink-subtle: #FFF9FA;
+  --color-brand-dark: #111827;
+  --color-brand-charcoal: #1F2937;
+
+  --shadow-soft-glass: 0 20px 40px -15px rgba(236, 72, 153, 0.08), 0 0 15px 0 rgba(0, 0, 0, 0.03);
+  --shadow-glow: 0 0 25px -5px rgba(236, 72, 153, 0.4);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: rgba(236, 72, 153, 0.2);
+  color: #EC4899;
+}

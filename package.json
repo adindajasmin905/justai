@@ -1,0 +1,22 @@
+{
+  "name": "justside-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JUSTside - Asisten AI Content Automation #1",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:css && node server.js",
+    "start": "npm run build:css && node server.js",
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./public/styles.css --minify",
+    "build": "npm run build:css && node --check server.js && node --check src/config/options.js && node --check src/services/geminiContentService.js && node --check src/utils/cache.js && node --check src/utils/rateLimiter.js && node --check src/utils/projectZip.js && node --check public/script.js",
+    "lint": "node --check server.js && node --check src/config/options.js && node --check src/services/geminiContentService.js && node --check src/utils/cache.js && node --check src/utils/rateLimiter.js && node --check src/utils/projectZip.js && node --check public/script.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "compression": "^1.8.2",
+    "express": "^4.21.2",
+    "tailwindcss": "^4.3.5"
+  }
+}

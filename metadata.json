@@ -1,0 +1,8 @@
+{
+  "name": "JUSTside",
+  "description": "Asisten AI Content Automation berbasis API untuk kreator dan integrasi aplikasi mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
