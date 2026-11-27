@@ -17,7 +17,7 @@ const ALLOWED_PROJECT_FILES = [
   'src/utils/projectZip.js',
   'public/index.html',
   'public/script.js',
-  'public/styles.css',
+  'public/style.css',
 ];
 
 function toDosTimeDate(date) {
